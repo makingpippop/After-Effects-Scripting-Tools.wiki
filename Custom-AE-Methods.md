@@ -34,5 +34,38 @@ app.project.rootFolder._getAllItems().Composition
 ___
 
 ##PropertyGroup
+	app.project.item(index).layer(index).propertyGroup._removeKeys();
+
+>**Description**
+
+    Delete all keyframes from a property group
+
+>**Returns**
+
+    nothing
+
+>**Example(s)**
+
+```javascript
+app.project.item(1).layer(1).transform._removeKeys()
+```
+___
 ##Property
+	app.project.item(index).layer(index).propertyGroup._removeKeys();
+
+>**Description**
+
+    Delete all keyframes from the called property
+
+>**Returns**
+
+    nothing
+
+>**Example(s)**
+
+```javascript
+app.project.item(1).layer(1).transform.position._removeKeys();
+app.project.item(1).layer(1).property("Scale")._removeKeys();
+app.project.item(1).layer(1).marker._removeKeys()
+```
 ##FootageItem
