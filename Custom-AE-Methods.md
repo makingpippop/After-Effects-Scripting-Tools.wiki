@@ -34,6 +34,7 @@ app.project.rootFolder._getAllItems().Composition
 ___
 
 ##PropertyGroup
+####_removeKeys()
 	app.project.item(index).layer(index).propertyGroup._removeKeys();
 
 >**Description**
@@ -51,6 +52,7 @@ app.project.item(1).layer(1).transform._removeKeys()
 ```
 ___
 ##Property
+####_removeKeys()
 	app.project.item(index).layer(index).propertyGroup._removeKeys();
 
 >**Description**
