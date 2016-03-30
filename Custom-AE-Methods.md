@@ -26,6 +26,7 @@ typeName{
 ```
 
 >**Example(s)**
+
 ```javascript
 //list all the composition in the project
 app.project.rootFolder._getAllItems().Composition
