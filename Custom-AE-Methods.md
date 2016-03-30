@@ -3,17 +3,19 @@
 ####_getAllItems()
 app.project.rootFolder._getAllItems(_exceptions,_function)
 
-**Description**
+>**Description**
+
 Retreive all the items in a folder and his subfolder(s)
 
-**Parameters**
+>**Parameters**
 
 Parameter | Description | optional
 --------- | ----------- | --------
 _exceptions | Array containing the name of the folders to ignore. Ex : ["Solids","TEST","X_PROJECT"] | ✓
 _function | Function that you want to execute to each item found. If the _function parameters is not set, this method will return a JSON containing all the items | ✓
 
-**Return**
+>**Returns**
+
 JSON with all the items if the _function parameter is _undefined_
 ```json
 {
@@ -23,7 +25,7 @@ typeName{
 }
 ```
 
-**Exemple**
+>**Example(s)**
 ```javascript
 //list all the composition in the project
 app.project.rootFolder._getAllItems().Composition
