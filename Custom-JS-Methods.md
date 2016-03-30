@@ -21,10 +21,24 @@
 >**Example(s)**
 
 ```javascript
-var arrA = [0,1,2,3];
-var arrB = [1,1,2,2];
-arrA._combine(arrB,"+"); // returns [1,2,4,5]
-arrA._combine(arrB,"*"); // returns [0,1,4,6]
+/* Parameter = Array --------------------------------------------------------------------- */
+var arrA = [0,1,2,3,4];
+var arrB = [1,1,2,2,0];
+//sum
+arrA._combine(arrB,"+"); // returns [1,2,4,5,4]
+//diff
+arrA._combine(arrB,"-"); // returns [-1,0,0,1,4]
+//multiply
+arrA._combine(arrB,"*"); // returns [0,1,4,6,0]
+//divide
+arrA._combine(arrB,"/"); // Because of index 4 of arrB, returns an error : Cannot divide by 0
+/* Parameter = different length Array ----------------------------------------------------- */
+var arrB = [2,2,0];
+//_combine will transform [2,2,0] to [2,2,0,0,0]
+arrA._combine(arrB,"+"); // returns [2,3,2,3,4]
+/* Parameter = Number --------------------------------------------------------------------- */
+arrA._combine(3,"+") // returns [3,4,5,6,7]
+
 ```
 ___
 

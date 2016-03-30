@@ -17,7 +17,7 @@
 >**Returns**
 
     JSON with all the items if the _function parameter is _undefined_
-```json
+```
 {
 typeName{
     itemID : itemObject
