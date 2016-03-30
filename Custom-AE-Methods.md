@@ -5,7 +5,7 @@ app.project.rootFolder._getAllItems(_exceptions,_function)
 
 >**Description**
 
-Retreive all the items in a folder and his subfolder(s)
+    Retreive all the items in a folder and his subfolder(s)
 
 >**Parameters**
 
@@ -16,7 +16,7 @@ _function | Function that you want to execute to each item found. If the _functi
 
 >**Returns**
 
-JSON with all the items if the _function parameter is _undefined_
+    JSON with all the items if the _function parameter is _undefined_
 ```json
 {
 typeName{
