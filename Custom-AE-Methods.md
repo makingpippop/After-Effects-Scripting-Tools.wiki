@@ -10,7 +10,7 @@ app.project.rootFolder._getAllItems(_exceptions,_function)
 >**Parameters**
 
 | Parameter | Description | optional |
-| :---      | :---        |     ---: |
+| :---      | :---        |  :---:   |
 | _exceptions | Array containing the name of the folders to ignore. Ex : ["Solids","TEST","X_PROJECT"] | ✓ |
 | _operator | Function that you want to execute to each item found. If the _function parameters is not set, this method will return a JSON containing all the items | ✓ |
 

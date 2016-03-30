@@ -10,9 +10,9 @@
 >**Parameters**
 
 | Parameter | Description | optional |
-| :---      | :---        |     ---: |
+| :---      | :---        |  :---:   |
 | _arr |  Array or number to combine with the array. If this is a number it will be applied to every element of the array. If the arrays are not the same length, the smaller array will be filled with 0 or 1 (since you can't divide by 0) | |
-| _function | String of the mathematical Operator ("+", "-" , "/" , "*") | |
+| 	_function | String of the mathematical Operator ("+", "-" , "/" , "*") | |
 
 >**Returns**
 
