@@ -1,7 +1,7 @@
 #Custom AE Methods
 ##FolderItem
 ####_getAllItems()
-app.project.rootFolder._getAllItems(_exceptions,_function)
+    app.project.rootFolder._getAllItems(_exceptions,_function)
 
 >**Description**
 
