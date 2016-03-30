@@ -1,7 +1,7 @@
 #Custom JS Methods
 ##Array
 ####_combine()
-[]._combine(_arr,_operator)
+    []._combine(_arr,_operator)
 
 >**Description**
 
